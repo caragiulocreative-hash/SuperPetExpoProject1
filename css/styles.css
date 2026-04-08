@@ -1,0 +1,489 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* CSS Document */
+
+
+/* =========================
+   RESET / BASE
+========================= */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+/*  border: 1px solid green;*/
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+  	font-family: SN Pro;
+  	font-size: 16px;
+ 	line-height: 1.6;
+  	color: #000000;
+  	background: #ffffff;
+}
+
+/* Margin - All */
+.m-0 { margin: 0; }
+.m-1 { margin: 4px; }
+.m-2 { margin: 8px; }
+.m-3 { margin: 16px; }
+.m-4 { margin: 24px; }
+.m-5 { margin: 32px; }
+
+/* Margin - Top */
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: 4px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 16px; }
+.mt-4 { margin-top: 24px; }
+.mt-5 { margin-top: 32px; }
+
+/* Margin - Bottom */
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 4px; }
+.mb-2 { margin-bottom: 8px; }
+.mb-3 { margin-bottom: 16px; }
+.mb-4 { margin-bottom: 24px; }
+.mb-5 { margin-bottom: 32px; }
+
+/* Margin - Left */
+.ml-0 { margin-left: 0; }
+.ml-1 { margin-left: 4px; }
+.ml-2 { margin-left: 8px; }
+.ml-3 { margin-left: 16px; }
+.ml-4 { margin-left: 24px; }
+.ml-5 { margin-left: 32px; }
+
+/* Margin - Right */
+.mr-0 { margin-right: 0; }
+.mr-1 { margin-right: 4px; }
+.mr-2 { margin-right: 8px; }
+.mr-3 { margin-right: 16px; }
+.mr-4 { margin-right: 24px; }
+.mr-5 { margin-right: 32px; }
+
+/* Margin - X Axis */
+.mx-0 { margin-left: 0; margin-right: 0; }
+.mx-1 { margin-left: 4px; margin-right: 4px; }
+
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+.sn-pro-snpro {
+  font-family: "SN Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.atma-light {
+  font-family: "Atma", system-ui;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.atma-regular {
+  font-family: "Atma", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.atma-medium {
+  font-family: "Atma", system-ui;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.atma-semibold {
+  font-family: "Atma", system-ui;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.atma-bold {
+  font-family: "Atma", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 70px;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  font-family: "Atma";
+}
+
+h2 {
+  font-size: 35px;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+h2 i {
+  margin-left: 15px;
+  margin-right: 15px;
+  color: #e09900;
+}
+
+h3 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+h4 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  font-weight: 400;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+small {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  font-weight: 400;
+  display: block;
+}
+
+.center-text {
+  text-align: center;
+}
+
+/* =========================
+   LINKS
+========================= */
+a:link, a:visited {
+  color: #304098;
+}
+
+a:hover {
+  color: #e09900;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #e09900;
+}
+
+a:focus {
+  outline: 2px dotted #304098;
+}
+
+/* =========================
+   LAYOUT / CONTAINERS
+========================= */
+
+.container {
+  	max-width: 1200px;
+  	margin: 0 auto;
+  	padding: 0 30px;
+}
+
+section {
+	padding: 30px 0;
+  	scroll-margin-top: 60px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+header {
+	position: sticky;
+	top: 0;
+	z-index: 9999;
+}
+
+.nav-img {
+  	width: 200px;
+}
+
+.nav-img img {
+  	width: 100%;
+  	height: auto;
+  	display: block;
+}
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+	background-color: #e09900;
+	padding: 15px 0;
+	color: #ffffff;
+}
+
+.nav {
+	list-style: none; /*takes away bullets*/
+	padding: 0;
+	margin: 0;
+	display: flex;
+	gap: 20px;
+	justify-content: center;
+}
+
+.nav a { /*Do I need this?*/
+	text-decoration: none; /*takes away link underline*/
+	color: #000000;
+	font-weight: bold;
+}
+
+.nav a:hover {
+	text-decoration: none;
+	color: #304098;
+}
+
+.nav-items {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+.hero-img {
+	position: relative;
+	background-image: url("../img/LandingPageImg.jpg");
+	background-size: cover;
+	background-position: center bottom 30%;
+	color: #ffffff;
+	text-align: center;
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
+
+.hero-img::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(2,6,18,0.65)
+}
+
+.hero-img > * {
+	position: relative;
+	z-index: 1;
+}
+
+.right-img img {
+	object-fit: cover;
+    object-position: 10% center!important;
+}
+
+.left-img img {
+	object-fit: cover;
+    object-position: 60% center!important;
+}
+
+.square-img {
+	max-width: 100%;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+    height: auto;
+	border-radius: 10px;
+}
+
+.square-img:hover {
+	box-shadow: 0px 0px 12px 0px rgba(0,0,0,0.75);
+}
+
+.square-img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	object-position: center;
+}
+
+.rect-img:hover {
+	box-shadow: 0px 0px 12px 0px rgba(0,0,0,0.75);
+}
+
+.rect-img {
+	width: 100%;
+    height: 500px;
+    overflow: hidden;
+	border-radius: 10px;
+	object-fit: cover;
+	display: block;
+	object-position: bottom;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.blue-gradient-section {
+  background: #304098;
+  background: radial-gradient(circle, rgba(48, 64, 152, 0.24) 0%, rgba(48, 64, 152, 0.61) 100%);
+}
+
+.yellow-gradient-section {
+  background: #FFFFFF;
+  background: linear-gradient(178deg, rgba(255, 255, 255, 0) 30%, rgba(224, 153, 0, 1) 100%);
+}
+
+/* =========================
+   COMPONENTS
+========================= */
+
+.card {
+  background-color: #BBE0E6;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+	box-shadow: 0px 0px 12px 0px rgba(0,0,0,0.75);
+}
+
+.card-img {
+	max-width: 100%;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+}
+
+.card-img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.card-text-frame {
+	padding: 15px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.main-btn:link,
+.main-btn:visited,
+.main-btn:active,
+.main-btn:focus {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #304098;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 250ms ease;
+  margin-bottom: 30px;
+}
+
+.main-btn:hover {
+  background-color: #e09900;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.20);
+}
+
+/* =========================
+   GRID
+========================= */
+
+.two-column-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr; /*it's okay that there is an error here*/
+	grid-gap: 30px;
+	align-items: center;
+}
+
+.flexleft-two-column-grid {
+	display: grid;
+	grid-template-columns: 60% auto; /*it's okay that there is an error here*/
+	grid-gap: 30px;
+	align-items: center;
+}
+
+.flexright-two-column-grid {
+	display: grid;
+	grid-template-columns: 40% auto; /*it's okay that there is an error here*/
+	grid-gap: 40px;
+	align-items: center;
+}
+
+.three-column-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-gap: 30px;
+}
+
+.four-column-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	grid-gap: 30px;
+	padding-top: 10px;
+	padding-bottom: 30px;
+}
+
+/* =========================
+   TABLE
+========================= */
+.round-table {
+	border-radius: 10px;
+	border: solid 1px #ccc;
+	overflow: hidden;
+}
+.faq-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.faq-table thead th {
+	background-color: #304098;
+	padding: 16px;
+	text-align: left;
+	font-weight: bold;
+	color: #fff;
+}
+
+.faq-table tbody td {
+	padding: 16px;
+	vertical-align: top;
+	text-align: left;
+}
+
+.faq-table tbody tr {
+	border-bottom: solid 1px #ccc;
+	background: #ffffff;
+}
+
+.faq-table tbody tr:last-child {
+	border-bottom: none;
+}
+
+.faq-table tbody tr:hover {
+	background: #e09900;
+	box-shadow: 0px 0px 12px 0px rgba(0,0,0,0.75);
+	transition: all 250ms;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background-color: #e09900;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
